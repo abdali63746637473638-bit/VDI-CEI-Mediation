@@ -1,0 +1,8 @@
+# Keep source data private; add only data you have permission to redistribute.
+data/raw/*
+!data/raw/README.md
+results/*
+!results/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]

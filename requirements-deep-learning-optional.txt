@@ -1,0 +1,3 @@
+# Optional only: TensorFlow/Keras imports are present in machine_learning_analysis.py.
+# The current script does not yet implement LSTM/CNN model training.
+tensorflow
