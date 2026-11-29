@@ -1,0 +1,39 @@
+{
+  "n": 1360,
+  "cities": 25,
+  "excluded_requested_city_rows": 2214,
+  "label_changed_included": 47,
+  "excluded_invalid": 157,
+  "positive": 25,
+  "p_lt_05": 21,
+  "q_lt_05": 20,
+  "pooled": {
+    "city": "All25_HC3",
+    "city_cn": "All25_HC3",
+    "n": 1360,
+    "n_cities": 25,
+    "beta": 0.005101627825907913,
+    "ci_low": 0.0037863936682217872,
+    "ci_high": 0.006416861983594039,
+    "p_hc3": 2.905679289986357e-14,
+    "r2": 0.6741960083122536,
+    "partial_r2_height": 0.09634429625653142,
+    "coverage_beta": 1.1786565115298964,
+    "height_min": 4.930964332359864,
+    "height_max": 75.78638654948956
+  },
+  "excluded_cities": [
+    "Foshan",
+    "Zhuhai",
+    "Dongguan",
+    "Fuzhou",
+    "Lanzhou",
+    "Guiyang",
+    "Dalian"
+  ],
+  "input_sha256": {
+    "validated_city_results/model_grid_data.csv": "d3bba166c6f644479a334e3079c76d067fe63790ac33f08c78edf26cd4ed6fbf",
+    "four_municipalities_cbmf_5km_grid.csv": "2cde6443888ac839b12356917a0b1f01aa415eabdce89457e252f8c9b93a8ee4",
+    "gansu_shaanxi_5km_height_backscatter_grid.csv": "397adade7f5079e78d9e2180fcce057303a9443bf2e65861a2716b0059484cd7"
+  }
+}
